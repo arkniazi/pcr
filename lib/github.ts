@@ -164,18 +164,217 @@ export class GitHubClient {
     }
   }
 
+  async getCollaboratorRepositories(): Promise<string[]> {
+    console.log('Fetching repositories where user is a collaborator...')
+    const repositories: string[] = []
+    let page = 1
+    const perPage = 100
+
+    try {
+      while (true) {
+        const response = await fetch(`https://api.github.com/user/repos?page=${page}&per_page=${perPage}&type=all`, {
+          headers: {
+            Authorization: `Bearer ${this.accessToken}`,
+            Accept: 'application/vnd.github.v3+json',
+            'User-Agent': 'PR-Report-App/1.0',
+          },
+        })
+
+        if (!response.ok) {
+          console.error(`Failed to fetch repositories page ${page}:`, response.status, response.statusText)
+          break
+        }
+
+        const repos = await response.json()
+        
+        if (repos.length === 0) {
+          break
+        }
+
+        // Add repository full names
+        repos.forEach((repo: any) => {
+          repositories.push(repo.full_name)
+        })
+
+        console.log(`Fetched ${repos.length} repositories from page ${page}`)
+
+        if (repos.length < perPage) {
+          break
+        }
+
+        page++
+        await new Promise(resolve => setTimeout(resolve, 500)) // Rate limiting
+      }
+
+      console.log(`Total repositories found: ${repositories.length}`)
+      return repositories
+    } catch (error) {
+      console.error('Error fetching collaborator repositories:', error)
+      return []
+    }
+  }
+
+  async getRepositoryPRs(repoFullName: string, username: string): Promise<GitHubPR[]> {
+    console.log(`Fetching PRs from repository: ${repoFullName}`)
+    const [owner, repo] = repoFullName.split('/')
+    const prs: GitHubPR[] = []
+    let page = 1
+    const perPage = 100
+
+    try {
+      while (true) {
+        const response = await fetch(
+          `https://api.github.com/repos/${owner}/${repo}/pulls?page=${page}&per_page=${perPage}&state=all`,
+          {
+            headers: {
+              Authorization: `Bearer ${this.accessToken}`,
+              Accept: 'application/vnd.github.v3+json',
+              'User-Agent': 'PR-Report-App/1.0',
+            },
+          }
+        )
+
+        if (!response.ok) {
+          console.error(`Failed to fetch PRs from ${repoFullName} page ${page}:`, response.status, response.statusText)
+          break
+        }
+
+        const pulls = await response.json()
+        
+        if (pulls.length === 0) {
+          break
+        }
+
+        // Filter PRs where the user is involved
+        const userPRs = pulls.filter((pull: any) => 
+          pull.user?.login === username ||
+          pull.assignees?.some((assignee: any) => assignee.login === username) ||
+          pull.requested_reviewers?.some((reviewer: any) => reviewer.login === username)
+        )
+
+        // Transform to GitHubPR format
+        const transformedPRs = userPRs.map((pull: any) => ({
+          id: pull.id,
+          number: pull.number,
+          title: pull.title,
+          body: pull.body,
+          html_url: pull.html_url,
+          created_at: pull.created_at,
+          updated_at: pull.updated_at,
+          merged_at: pull.merged_at,
+          closed_at: pull.closed_at,
+          state: pull.state,
+          draft: pull.draft || false,
+          additions: pull.additions,
+          deletions: pull.deletions,
+          changed_files: pull.changed_files,
+          commits: pull.commits,
+          comments: pull.comments,
+          labels: pull.labels?.map((label: any) => ({
+            name: label.name,
+            color: label.color,
+          })),
+          assignees: pull.assignees?.map((assignee: any) => ({
+            login: assignee.login,
+          })),
+          requested_reviewers: pull.requested_reviewers?.map((reviewer: any) => ({
+            login: reviewer.login,
+          })),
+          repository: {
+            id: pull.base?.repo?.id || 0,
+            full_name: pull.base?.repo?.full_name || repoFullName,
+            name: pull.base?.repo?.name || repo,
+            description: pull.base?.repo?.description,
+            language: pull.base?.repo?.language,
+            stargazers_count: pull.base?.repo?.stargazers_count || 0,
+            forks_count: pull.base?.repo?.forks_count || 0,
+            owner: {
+              login: pull.base?.repo?.owner?.login || owner,
+            },
+          },
+        }))
+
+        prs.push(...transformedPRs)
+
+        if (pulls.length < perPage) {
+          break
+        }
+
+        page++
+        await new Promise(resolve => setTimeout(resolve, 500)) // Rate limiting
+      }
+
+      console.log(`Found ${prs.length} PRs in ${repoFullName}`)
+      return prs
+    } catch (error) {
+      console.error(`Error fetching PRs from ${repoFullName}:`, error)
+      return []
+    }
+  }
+
   async getAllPullRequests(username: string, maxPages = 10): Promise<GitHubPR[]> {
     console.log(`Starting to fetch all PRs for user: ${username}`)
     let allPRs: GitHubPR[] = []
     let page = 1
     const perPage = 100
 
-    // Try multiple search strategies to find PRs
-    const searchStrategies = [
+    // First, get user's organizations to include org repositories
+    let organizations: string[] = []
+    try {
+      const orgResponse = await fetch('https://api.github.com/user/orgs', {
+        headers: {
+          Authorization: `Bearer ${this.accessToken}`,
+          Accept: 'application/vnd.github.v3+json',
+          'User-Agent': 'PR-Report-App/1.0',
+        },
+      })
+      
+      if (orgResponse.ok) {
+        const orgs = await orgResponse.json()
+        organizations = orgs.map((org: any) => org.login)
+        console.log(`Found ${organizations.length} organizations: ${organizations.join(', ')}`)
+      }
+    } catch (error) {
+      console.log('Could not fetch organizations, continuing with user repositories only')
+    }
+
+    // Try multiple search strategies to find PRs from all repositories where user contributes
+    let searchStrategies = [
+      // PRs authored by the user
       `author:${username} type:pr`,
       `author:${username} is:pr`,
+      
+      // PRs where user is involved (reviewer, assignee, etc.)
       `involves:${username} type:pr`,
+      `involves:${username} is:pr`,
+      
+      // PRs assigned to the user
+      `assignee:${username} type:pr`,
+      `assignee:${username} is:pr`,
+      
+      // PRs where user is requested as reviewer
+      `review-requested:${username} type:pr`,
+      `review-requested:${username} is:pr`,
+      
+      // PRs where user has commented
+      `commenter:${username} type:pr`,
+      `commenter:${username} is:pr`,
+      
+      // PRs in repositories where user has contributed (broader search)
+      `user:${username} type:pr`,
+      `user:${username} is:pr`,
     ]
+
+    // Add organization-specific searches
+    organizations.forEach(org => {
+      searchStrategies.push(
+        `org:${org} author:${username} type:pr`,
+        `org:${org} involves:${username} type:pr`,
+        `org:${org} assignee:${username} type:pr`,
+        `org:${org} review-requested:${username} type:pr`,
+        `org:${org} commenter:${username} type:pr`
+      )
+    })
 
     for (const strategy of searchStrategies) {
       console.log(`Trying search strategy: ${strategy}`)
@@ -250,11 +449,10 @@ export class GitHubClient {
           await new Promise(resolve => setTimeout(resolve, 500))
         }
 
-        // If this strategy found PRs, use them
+        // Add PRs from this strategy to the total collection
         if (strategyPRs.length > 0) {
           console.log(`Successfully found ${strategyPRs.length} PRs with strategy: ${strategy}`)
-          allPRs = strategyPRs
-          break // Use the first strategy that works
+          allPRs = [...allPRs, ...strategyPRs]
         }
 
       } catch (error) {
@@ -264,6 +462,27 @@ export class GitHubClient {
     }
 
     console.log(`Final result: Found ${allPRs.length} PRs total`)
+
+    // Also try to fetch PRs from repositories where user is a collaborator
+    try {
+      console.log('Fetching PRs from collaborator repositories...')
+      const collaboratorRepos = await this.getCollaboratorRepositories()
+      
+      for (const repo of collaboratorRepos.slice(0, 10)) { // Limit to first 10 repos to avoid rate limits
+        try {
+          const repoPRs = await this.getRepositoryPRs(repo, username)
+          allPRs = [...allPRs, ...repoPRs]
+          console.log(`Found ${repoPRs.length} PRs in ${repo}`)
+          
+          // Add delay to avoid rate limits
+          await new Promise(resolve => setTimeout(resolve, 1000))
+        } catch (error) {
+          console.error(`Error fetching PRs from ${repo}:`, error)
+        }
+      }
+    } catch (error) {
+      console.error('Error fetching collaborator repository PRs:', error)
+    }
 
     // Remove duplicates based on PR ID
     const uniquePRs = allPRs.filter((pr, index, self) => 

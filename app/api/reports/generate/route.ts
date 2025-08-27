@@ -1,5 +1,5 @@
 import { createClient } from '@/lib/supabase/server'
-import { generateContributionReport } from '@/lib/openai'
+import { generateEnhancedReport } from '@/lib/enhanced-reports'
 import { NextRequest, NextResponse } from 'next/server'
 
 export async function POST(request: NextRequest) {
@@ -69,16 +69,16 @@ export async function POST(request: NextRequest) {
       })
     }
 
-    // Generate the report using OpenAI
-    const { title, content } = await generateContributionReport(prs, githubUsername)
+    // Generate the enhanced report using the new system
+    const enhancedReport = await generateEnhancedReport(prs, githubUsername)
 
     // Store the report in database
     const { data: report, error: reportError } = await supabase
       .from('reports')
       .insert({
         user_id: user.id,
-        title,
-        report_text: content,
+        title: enhancedReport.title,
+        report_text: enhancedReport.content,
         pr_count: prs.length,
       })
       .select()
@@ -92,9 +92,12 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({
       success: true,
       report_id: report.id,
-      title,
+      title: enhancedReport.title,
       pr_count: prs.length,
-      message: 'Report generated successfully',
+      repository_count: enhancedReport.overall_expertise.total_repositories,
+      message: 'Enhanced report generated successfully',
+      repository_analyses: enhancedReport.repository_analyses,
+      overall_expertise: enhancedReport.overall_expertise
     })
   } catch (error) {
     console.error('Error generating report:', error)

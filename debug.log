@@ -2446,3 +2446,905 @@
   "pr_count": 68
 }
 
+2025-08-26T13:34:51.677Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:34:51.983Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:34:51.983Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:34:51.984Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:34:52.315Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 68
+}
+
+2025-08-26T13:34:52.658Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:34:53.258Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:34:53.258Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:34:53.259Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:34:53.577Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 68
+}
+
+2025-08-26T13:34:59.971Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:35:00.255Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:35:00.255Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:35:00.255Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:35:00.552Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 68
+}
+
+2025-08-26T13:35:00.885Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:35:01.431Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:35:01.432Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:35:01.432Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:35:01.728Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 68
+}
+
+2025-08-26T13:35:03.482Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:35:03.772Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:35:03.773Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:35:03.773Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:35:04.061Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 68
+}
+
+2025-08-26T13:35:04.403Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:35:04.965Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:35:04.966Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:35:04.967Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:35:05.263Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 68
+}
+
+2025-08-26T13:42:40.310Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:42:40.869Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:42:40.869Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:42:40.869Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:42:41.584Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 68
+}
+
+2025-08-26T13:42:41.924Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:42:42.470Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:42:42.471Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:42:42.472Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:42:42.813Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 68
+}
+
+2025-08-26T13:43:19.273Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:43:19.566Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:43:19.566Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:43:19.566Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:43:19.984Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-26T13:43:20.288Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:43:20.861Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:43:20.861Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:43:20.861Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:43:21.189Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-26T13:43:29.718Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:43:30.029Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:43:30.029Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:43:30.029Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:43:30.323Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-26T13:43:30.649Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:43:31.231Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:43:31.231Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:43:31.231Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:43:31.544Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-26T13:50:38.735Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:50:39.282Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:50:39.282Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:50:39.282Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:50:39.593Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-26T13:50:39.946Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:50:40.560Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:50:40.560Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:50:40.560Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:50:40.868Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-26T13:51:18.308Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:51:18.616Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:51:18.617Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:51:18.617Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:51:18.931Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-26T13:51:19.275Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:51:19.880Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:51:19.881Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:51:19.881Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:51:20.202Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-26T13:51:21.854Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:51:22.181Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:51:22.181Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:51:22.182Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:51:22.483Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-26T13:51:22.833Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-26T13:51:23.389Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-26T13:51:23.390Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-26T13:51:23.390Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-26T13:51:23.696Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-27T09:02:36.186Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-27T09:02:36.324Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-27T09:02:36.326Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-27T09:02:36.326Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-27T09:02:36.574Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-27T09:02:36.877Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-27T09:02:37.238Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-27T09:02:37.239Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-27T09:02:37.239Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-27T09:02:37.402Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-27T09:03:33.655Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-27T09:03:33.806Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-27T09:03:33.807Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-27T09:03:33.807Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-27T09:03:33.952Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
+2025-08-27T09:03:34.121Z [INFO] GITHUB_STATUS: GitHub status check started
+
+2025-08-27T09:03:34.483Z [INFO] GITHUB_STATUS: User authenticated
+{
+  "user_id": "066e441d-3994-490d-aec9-bc1ecda6b6bb",
+  "email": "abdul.r1@turing.com",
+  "metadata_keys": [
+    "avatar_url",
+    "custom_claims",
+    "email",
+    "email_verified",
+    "full_name",
+    "github_access_token",
+    "github_avatar_url",
+    "github_connected_at",
+    "github_id",
+    "github_name",
+    "github_username",
+    "iss",
+    "name",
+    "phone_verified",
+    "picture",
+    "provider_id",
+    "sub"
+  ]
+}
+
+2025-08-27T09:03:34.484Z [INFO] GITHUB_STATUS: GitHub connection found in metadata
+
+2025-08-27T09:03:34.485Z [INFO] GITHUB_STATUS: Getting PR count from database
+
+2025-08-27T09:03:34.636Z [INFO] GITHUB_STATUS: GitHub status from metadata
+{
+  "connected": true,
+  "username": "arkniazi",
+  "avatar_url": "https://avatars.githubusercontent.com/u/8684975?v=4",
+  "name": "Abdul Rahman Khan",
+  "public_repos": null,
+  "pr_count": 80
+}
+
